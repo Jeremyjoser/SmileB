@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111111">
+    <title>SMILE | Sabor que se disfruta</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="loader" id="loader">
+        <div class="loader-logo">SMILE<span>.</span></div>
+        <div class="loader-line"><span></span></div>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <header class="navbar" id="navbar">
+        <a href="#inicio" class="logo">SMILE<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#experiencia">Experiencia</a>
+            <a href="#carta">Carta</a>
+            <button class="login-open" id="login-open">Iniciar sesión</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-bg"></div>
+            <div class="hero-grain"></div>
+
+            <div class="hero-content">
+                <span class="eyebrow"><span class="red-dot"></span> BIENVENIDO A SMILE</span>
+
+                <h1>
+                    EL SABOR
+                    <span>QUE TE</span>
+                    <span class="outlined">HACE SONREÍR.</span>
+                </h1>
+
+                <p>
+                    No hacemos hamburguesas comunes.
+                    Creamos combinaciones para disfrutar cada bocado.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#carta" class="primary-button magnetic">
+                        EXPLORAR CARTA <span>↗</span>
+                    </a>
+                    <a href="#experiencia" class="secondary-button">
+                        CONÓCENOS <span>↓</span>
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>HECHO PARA DISFRUTAR</span>
+                    <span>SMILE EXPERIENCE · 2026</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-circle"></div>
+                <div class="hero-orbit"></div>
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1100"
+                    alt="Hamburguesa SMILE"
+                    class="hero-burger"
+                >
+                <span class="hero-sticker">100%<br>SABOR</span>
+                <span class="hero-side-text">MADE TO MAKE YOU SMILE</span>
+            </div>
+
+            <div class="hero-scroll">
+                <span></span>
+                SCROLL PARA DESCUBRIR
+            </div>
+        </section>
+
+        <section class="experience" id="experiencia">
+            <div class="experience-text reveal">
+                <span class="eyebrow">MÁS QUE UNA HAMBURGUESA</span>
+                <h2>EL PLACER ESTÁ EN <span>CADA DETALLE.</span></h2>
+                <p>
+                    En SMILE creemos que una buena experiencia comienza
+                    con ingredientes bien combinados, sabores intensos
+                    y una preparación hecha para disfrutar.
+                </p>
+                <a href="#carta" class="text-link">DESCUBRE NUESTRA CARTA <span>↗</span></a>
+            </div>
+
+            <div class="experience-image reveal">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=1000" alt="Hamburguesa artesanal">
+                <span class="image-caption">SMILE — GOOD FOOD, GOOD MOOD.</span>
+            </div>
+        </section>
+
+        <section class="cinematic" id="cinematic">
+            <div class="cinematic-bg"></div>
+
+            <div class="cinematic-copy reveal">
+                <span class="eyebrow">SMILE EXPERIENCE / 001</span>
+                <h2>NO ES SOLO<br>UNA <span>HAMBURGUESA.</span></h2>
+                <p>
+                    Es el encuentro perfecto entre textura, sabor
+                    e ingredientes que hacen de cada bocado algo especial.
+                </p>
+                <a href="#carta" class="primary-button magnetic">
+                    QUIERO VER LA CARTA <span>↗</span>
+                </a>
+            </div>
+
+            <div class="cinematic-stage" id="cinematic-stage">
+                <div class="cinematic-light"></div>
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200"
+                    alt="Hamburguesa cinematográfica"
+                    id="cinematic-burger"
+                >
+                <span class="ingredient ingredient-a">CHEDDAR</span>
+                <span class="ingredient ingredient-b">BACON</span>
+                <span class="ingredient ingredient-c">PREMIUM</span>
+                <span class="ingredient ingredient-d">SMILE B.</span>
+            </div>
+
+            <div class="cinematic-footer">
+                <span>UNA EXPERIENCIA DIFERENTE</span>
+                <span>SMILE — 001</span>
+            </div>
+        </section>
+
+        <section class="menu-section" id="carta">
+            <div class="menu-heading reveal">
+                <span class="eyebrow">DESCUBRE NUESTROS SABORES</span>
+                <h2>ELIGE TU <span>FAVORITO.</span></h2>
+                <p>Explora nuestra carta y personaliza tu pedido.</p>
+            </div>
+
+            <div class="category-wrapper">
+                <div class="category-tabs" id="category-tabs"></div>
+            </div>
+
+            <div class="menu-title-row">
+                <div>
+                    <span class="eyebrow">NUESTRA SELECCIÓN</span>
+                    <h3 id="category-title">Hamburguesas de carne</h3>
+                </div>
+                <span class="product-count" id="product-count"></span>
+            </div>
+
+            <div class="products-grid" id="products-grid"></div>
+        </section>
+
+        <section class="closing">
+            <div class="closing-inner reveal">
+                <span class="eyebrow">TU PRÓXIMO ANTOJO ESTÁ AQUÍ</span>
+                <h2>LET'S <span>SMILE.</span></h2>
+                <a href="#carta" class="primary-button">PEDIR AHORA <span>↗</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#inicio" class="logo">SMILE<span>.</span></a>
+        <p>BUEN SABOR. BUEN MOMENTO. UNA SONRISA.</p>
+        <span>© 2026 SMILE</span>
+    </footer>
+
+    <button class="cart-float" id="cart-open" aria-label="Abrir carrito">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-counter" id="cart-counter">0</span>
+    </button>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <aside class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <div>
+                <span class="eyebrow">TU SELECCIÓN</span>
+                <h2>MI PEDIDO<span>.</span></h2>
+                <p id="cart-subtitle">Tu carrito está esperando algo delicioso.</p>
+            </div>
+            <button class="close-button" id="cart-close">×</button>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Subtotal</span>
+                <strong id="cart-subtotal">S/ 0.00</strong>
+            </div>
+            <div class="cart-total-row final-total">
+                <span>Total</span>
+                <strong id="cart-total">S/ 0.00</strong>
+            </div>
+            <button class="checkout-button" id="checkout-button">
+                CONTINUAR PEDIDO <span>↗</span>
+            </button>
+            <p class="cart-disclaimer">El costo de envío se coordina al realizar el pedido.</p>
+        </div>
+    </aside>
+
+    <div class="modal-overlay" id="product-modal">
+        <div class="product-modal modal-box">
+            <button class="close-button modal-close" id="product-close">×</button>
+            <div id="product-modal-content"></div>
+        </div>
+    </div>
+
+    <!-- FORMULARIO DE PEDIDO CORREGIDO -->
+    <div class="modal-overlay" id="order-modal">
+        <div class="order-modal modal-box">
+            <button class="close-button modal-close" id="order-close">×</button>
+
+            <span class="eyebrow">FINALIZA TU PEDIDO</span>
+            <h2>DATOS DE <span>ENTREGA.</span></h2>
+            <p>Completa tus datos para registrar tu pedido.</p>
+
+            <form id="order-form">
+                <label for="order-name">Nombre completo</label>
+                <input type="text" id="order-name" maxlength="100" required>
+
+                <label for="order-phone">Número de celular</label>
+                <input type="tel" id="order-phone" maxlength="20" required>
+
+                <label for="order-address">Dirección de entrega</label>
+                <input type="text" id="order-address" maxlength="250" required>
+
+                <label for="order-note">Referencia e indicaciones (opcional)</label>
+                <textarea id="order-note" rows="3" maxlength="500"></textarea>
+
+                <div class="order-total">
+                    <span>Total del pedido</span>
+                    <strong id="order-total">S/ 0.00</strong>
+                </div>
+
+                <button type="submit" class="checkout-button" id="submit-order">
+                    CONFIRMAR PEDIDO
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="login-modal">
+        <div class="login-modal modal-box">
+            <button class="close-button modal-close" id="login-close">×</button>
+            <span class="eyebrow">ACCESO ADMINISTRATIVO</span>
+            <h2>HOLA, <span>SMILE.</span></h2>
+            <p>Ingresa con tu cuenta de administrador.</p>
+
+            <form id="login-form">
+                <label for="login-username">Usuario</label>
+                <input type="text" id="login-username" placeholder="Usuario administrador" required>
+
+                <label for="login-password">Contraseña</label>
+                <input type="password" id="login-password" placeholder="Tu contraseña" required>
+
+                <button type="submit" class="checkout-button" id="login-submit">
+                    INICIAR SESIÓN
+                </button>
+            </form>
+
+            <p class="login-notice">Acceso exclusivo para el administrador de SMILE.</p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="admin-panel">
+        <div class="admin-modal modal-box">
+            <div class="admin-header">
+                <div>
+                    <span class="eyebrow">SMILE / ADMINISTRACIÓN</span>
+                    <h2>PANEL <span>ADMIN.</span></h2>
+                    <p>Bienvenido, administrador.</p>
+                </div>
+                <button class="close-button" id="admin-logout" title="Cerrar sesión">×</button>
+            </div>
+
+            <div class="admin-month">
+                <label for="admin-month">Consultar mes</label>
+                <input type="month" id="admin-month">
+            </div>
+
+            <div class="admin-stats">
+                <div class="admin-stat">
+                    <span>INGRESOS</span>
+                    <strong id="admin-income">S/ 0.00</strong>
+                </div>
+                <div class="admin-stat">
+                    <span>GASTOS</span>
+                    <strong id="admin-expenses">S/ 0.00</strong>
+                </div>
+                <div class="admin-stat admin-profit">
+                    <span>GANANCIA NETA</span>
+                    <strong id="admin-profit">S/ 0.00</strong>
+                </div>
+            </div>
+
+            <div class="admin-forms">
+                <form id="admin-sale-form" class="admin-form">
+                    <h3>REGISTRAR VENTA</h3>
+                    <label for="sale-description">Descripción</label>
+                    <input type="text" id="sale-description" placeholder="Ej. Pedido SMILE #12" required>
+                    <label for="sale-amount">Importe (S/)</label>
+                    <input type="number" id="sale-amount" min="0.01" step="0.01" required>
+                    <button type="submit" class="checkout-button">GUARDAR VENTA</button>
+                </form>
+
+                <form id="admin-expense-form" class="admin-form">
+                    <h3>REGISTRAR GASTO</h3>
+                    <label for="expense-description">Descripción</label>
+                    <input type="text" id="expense-description" placeholder="Ej. Compra de insumos" required>
+                    <label for="expense-amount">Importe (S/)</label>
+                    <input type="number" id="expense-amount" min="0.01" step="0.01" required>
+                    <button type="submit" class="checkout-button">GUARDAR GASTO</button>
+                </form>
+            </div>
+
+            <button type="button" id="admin-refresh" class="admin-refresh">
+                ACTUALIZAR RESUMEN
+            </button>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

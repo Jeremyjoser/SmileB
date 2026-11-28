@@ -1,0 +1,19 @@
+{
+  "name": "smile-burgers",
+  "version": "1.0.0",
+  "description": "Sistema web de pedidos y administración de SMILE Burgers",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^13.2.0",
+    "connect-sqlite3": "^0.9.18",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0"
+  }
+}
